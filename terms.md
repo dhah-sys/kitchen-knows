@@ -6,7 +6,7 @@ title: Terms of use
 
 # Terms of use
 
-Effective November 14, 2026. Tum Tum, made by Dhiraj Pandey.
+Effective December 3, 2026. Tum Tum, made by Dhiraj Pandey.
 
 Tum Tum is licensed to you under **Apple's Standard License Agreement** (the "Licensed Application End User License Agreement"), which you can read at [apple.com/legal/internet-services/itunes/dev/stdeula](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These points add to it.
 
@@ -26,9 +26,10 @@ Recipes come from TheMealDB, a public recipe collection, or from links you impor
 
 - Plus is an auto-renewing subscription, yearly or monthly, at the price shown before you buy. Payment is taken by Apple when you confirm the purchase.
 - It renews automatically unless you turn off auto-renew at least 24 hours before the end of the current period, in **iPhone Settings > your name > Subscriptions**.
-- Reading receipts and grocery photos, and AI cooking answers, come with Plus. Without Plus, Tum Tum reads no receipts or grocery photos and answers cooking questions on your iPhone only. A receipt or a photo of groceries counts as one scan.
+- Reading receipts and grocery photos, and AI cooking answers, come with Plus. Without Plus, each new iPhone gets 1 free scan; after that Tum Tum reads no receipts or grocery photos and answers cooking questions on your iPhone only. A receipt or a photo of groceries counts as one scan.
 - The yearly plan may start with a free trial, shown before you buy. During the trial Plus reads up to 5 scans; the full limits start when the trial ends and the plan is paid.
-- Plus reads up to 30 scans in 30 days and 5 in an hour, shared by up to 5 iPhones on the same Apple ID, so that one person's use stays fair for everyone. A read with more than 50 items counts as 2.
+- Plus reads up to 50 scans in 30 days and 5 in an hour, shared by up to 5 iPhones on the same Apple ID, so that one person's use stays fair for everyone. A read with more than 50 items counts as 2.
+- Tum Tum Everything adds meal photos: up to 5 a day, and up to 10 in all during a free trial.
 - Your Kitchen, garden, recipes and shopping list stay free with or without Plus.
 
 ## Fair use
