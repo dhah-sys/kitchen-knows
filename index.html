@@ -116,6 +116,14 @@ a.poster{display:block}
 .poster img{width:100%;height:100%;object-fit:cover}
 .poster::after{content:"";position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px;border-radius:50%;
   background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat}
+.poster .views{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px}
+/* glowing promo band */
+.promo{margin-top:26px;background:radial-gradient(90% 70% at 50% 30%,#123d2a 0%,#07130d 75%);border-radius:36px;padding:28px 18px 30px;color:#fff;text-align:center;overflow:hidden}
+.promo .small{font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:#9ff0b9;margin-bottom:6px}
+.promo .sec-h{color:#fff;margin-bottom:18px}
+.promo .sec-h span{color:#7dff9f}
+.promo-phone{width:min(300px,78vw);margin:0 auto;border-radius:34px;overflow:hidden;border:6px solid #1c2a22;box-shadow:0 0 60px rgba(125,255,159,.25),0 24px 50px -10px rgba(0,0,0,.6);aspect-ratio:9/16;background:#07130d}
+.promo-phone video{width:100%;height:100%;object-fit:cover;display:block}
 .social .small{font-weight:800;opacity:.9;font-size:15px;margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
 
 /* guides */
@@ -189,6 +197,12 @@ footer a:hover{color:#fff}
   </div>
 </div>
 
+<div class="wrap"><div class="promo">
+  <div class="small">See it in 20 seconds</div>
+  <h2 class="sec-h">One photo.<br><span>Whole kitchen.</span></h2>
+  <div class="promo-phone"><video src="/img/home/promo-glow.mp4" poster="/img/home/promo-glow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Tum Tum in 20 seconds: snap your groceries, see what to eat first, grow your garden"></video></div>
+</div></div>
+
 <main class="wrap">
   <section>
     <h2 class="sec-h">Your kitchen,<br><span>sorted.</span></h2>
@@ -230,13 +244,13 @@ footer a:hover{color:#fff}
 <div class="wrap"><div class="social">
   <div class="wrap">
     <div>
-      <div class="small">Seen on Instagram</div>
+      <div class="small">Seen on Instagram · over 1 million views</div>
       <h2 class="sec-h">Every family<br>has one.</h2>
     </div>
     <div class="posters">
-      <a class="poster" href="https://www.instagram.com/reel/DgRCo1BBqgQ/" target="_blank" rel="noopener"><img src="/img/home/poster-leftovers.webp" alt="Video: who puts the leftovers back empty" loading="lazy"></a>
-      <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgR9GYRMEUO/" target="_blank" rel="noopener"><img src="/img/home/poster-still-cold.webp" alt="Video: reheated leftovers, still cold" loading="lazy"></a>
-      <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgQuOO1ixd4/" target="_blank" rel="noopener"><img src="/img/home/poster-lid.webp" alt="Video: where's the lid" loading="lazy"></a>
+      <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgMIdMos3um/" target="_blank" rel="noopener"><img src="/img/home/hit-last-piece.webp" alt="Video: who takes the last piece" loading="lazy"><span class="views">842K views</span></a>
+      <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgIuDzHsNZa/" target="_blank" rel="noopener"><img src="/img/home/hit-one-more-poke.webp" alt="Video: just one more poke" loading="lazy"><span class="views">177K views</span></a>
+      <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgHAJsFsP8Z/" target="_blank" rel="noopener"><img src="/img/home/hit-one-more-check.webp" alt="Video: just one more check" loading="lazy"><span class="views">105K views</span></a>
     </div>
   </div>
 </div></div>
