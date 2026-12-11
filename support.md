@@ -1,12 +1,12 @@
 ---
 layout: default
-description: "Help with Tum Tum: scanning receipts, Tum Tum Plus, reminders, timers, deleting your data and how to contact us."
+description: "Help with Tum Tum: scanning your groceries or a receipt, Tum Tum Plus, reminders, timers, deleting your data and how to contact us."
 title: Support
+tone: sky
+kicker: Help
+emoji: "💬"
 ---
-
-# Support
-
-Tum Tum turns your grocery receipts into a kitchen list and helps you eat food while it's still good.
+Snap your groceries or your grocery receipt, and Tum Tum turns it into a kitchen list and helps you eat food while it's still good.
 
 ## Get help
 
@@ -26,10 +26,10 @@ Open **iPhone Settings > your name > Subscriptions > Tum Tum**. Deleting the app
 **I bought Plus but the app doesn't show it.**
 In the app, open the Plus screen and tap **Restore purchases**.
 
-**Where do my receipt photos go?**
+**Where do my photos go?**
 Only when you scan, the photo goes through our server to Anthropic's Claude AI to be read. We don't keep the photo. Details are in the [privacy policy](privacy.html).
 
-**A receipt was read wrong.**
+**A photo was read wrong.**
 You can fix or remove any item before tapping Confirm, and edit any food later in Kitchen.
 
 **My cooking timer didn't ring.**

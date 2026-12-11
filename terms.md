@@ -1,11 +1,18 @@
 ---
 layout: default
-description: "The terms for using Tum Tum, the iPhone app that turns grocery receipts into a kitchen list: Plus subscription, estimates and your responsibilities."
+description: "The terms for using Tum Tum, the iPhone app that turns a photo of your groceries or your grocery receipt into a kitchen list: Plus subscription, estimates and your responsibilities."
 title: Terms of use
+tone: butter
+kicker: Terms
+emoji: "📜"
+toc:
+  - ["estimates-not-promises", "Estimates, not promises"]
+  - ["ai-reading-can-make-mistakes", "AI reading can make mistakes"]
+  - ["recipes-and-cooking", "Recipes and cooking"]
+  - ["tum-tum-plus", "Tum Tum Plus"]
+  - ["fair-use", "Fair use"]
+  - ["contact", "Contact"]
 ---
-
-# Terms of use
-
 Effective December 3, 2026. Tum Tum, made by Dhiraj Pandey.
 
 Tum Tum is licensed to you under **Apple's Standard License Agreement** (the "Licensed Application End User License Agreement"), which you can read at [apple.com/legal/internet-services/itunes/dev/stdeula](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). These points add to it.

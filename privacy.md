@@ -2,10 +2,23 @@
 layout: default
 description: "What Tum Tum collects, what stays on your iPhone, what our server keeps and for how long, and who else is involved. No account, no ads."
 title: Privacy policy
+tone: mint
+kicker: Privacy
+emoji: "🔒"
+toc:
+  - ["what-stays-on-your-iphone", "What stays on your iPhone"]
+  - ["photos-read-by-ai-receipts-and-groceries", "Photos read by AI: receipts and groceries"]
+  - ["our-server", "Our server"]
+  - ["food-lookups-and-recipes", "Food lookups and recipes"]
+  - ["ask-tum-tum-update-kitchen-voice-and-reading-aloud", "Ask Tum Tum, Update kitchen, voice and reading aloud"]
+  - ["siri-the-widget-reminders-and-cooking-timers", "Siri, the widget, reminders and cooking timers"]
+  - ["camera-and-photos", "Camera and photos"]
+  - ["subscriptions", "Subscriptions"]
+  - ["who-else-is-involved", "Who else is involved"]
+  - ["children", "Children"]
+  - ["your-choices-and-rights", "Your choices and rights"]
+  - ["changes", "Changes"]
 ---
-
-# Privacy policy
-
 Effective November 15, 2026. Tum Tum, made by Dhiraj Pandey.
 
 Tum Tum helps you keep track of the food you buy and eat it before it goes bad. We built it to know as little about you as possible. There is no account, no sign-up and no advertising, and we do not sell or share your information for advertising or tracking.
