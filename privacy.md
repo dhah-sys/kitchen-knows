@@ -92,6 +92,7 @@ Tum Tum Plus is sold through Apple. Apple handles payment; we never see your car
 - **Anthropic**: reads the photos you choose to scan, and answers the cooking questions you ask Tum Tum.
 - **TheMealDB**: recipes.
 - **Open Food Facts**: barcode lookups.
+- **Cloudflare**: counts visits to our website, tumtumapp.com (pages viewed, rough country, browser type), without cookies and without following you to other sites. It is not used in the app.
 
 Each receives only what is described above and must protect it at least as well as this policy does.
 
