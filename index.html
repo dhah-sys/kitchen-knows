@@ -66,7 +66,7 @@ header nav{display:flex;gap:16px;font-size:15px;font-weight:700;opacity:.92}
 @keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
 .iphone{position:relative;z-index:2;border-radius:46px;padding:9px;background:#0b0c0d;
   box-shadow:0 0 0 2px #2d2f32 inset,0 30px 70px -10px rgba(0,0,0,.45)}
-.iphone .screen{border-radius:38px;overflow:hidden;background:#fff;aspect-ratio:450/976}
+.iphone .screen{border-radius:38px;overflow:hidden;background:#07130d;aspect-ratio:9/16}
 .iphone video{width:100%;height:100%;object-fit:cover}
 .sticker{position:absolute;z-index:4;font-family:inherit;background:#fff;color:var(--ink);font-weight:800;font-size:14px;
   border-radius:14px;padding:8px 11px;box-shadow:0 10px 24px -8px rgba(0,0,0,.4);white-space:nowrap}
@@ -118,12 +118,6 @@ a.poster{display:block}
   background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat}
 .poster .views{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px}
 /* glowing promo band */
-.promo{margin-top:26px;background:radial-gradient(90% 70% at 50% 30%,#123d2a 0%,#07130d 75%);border-radius:36px;padding:28px 18px 30px;color:#fff;text-align:center;overflow:hidden}
-.promo .small{font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:#9ff0b9;margin-bottom:6px}
-.promo .sec-h{color:#fff;margin-bottom:18px}
-.promo .sec-h span{color:#7dff9f}
-.promo-phone{width:min(300px,78vw);margin:0 auto;border-radius:34px;overflow:hidden;border:6px solid #1c2a22;box-shadow:0 0 60px rgba(125,255,159,.25),0 24px 50px -10px rgba(0,0,0,.6);aspect-ratio:9/16;background:#07130d}
-.promo-phone video{width:100%;height:100%;object-fit:cover;display:block}
 .social .small{font-weight:800;opacity:.9;font-size:15px;margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
 
 /* guides */
@@ -191,17 +185,12 @@ footer a:hover{color:#fff}
       <div class="sticker s1"><i></i>Use soon</div>
       <div class="sticker s2"><i></i>Still good</div>
       <div class="iphone"><div class="screen">
-        <video src="/img/home/app-demo-clean.mp4" poster="/img/home/app-demo-clean-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="The Tum Tum app sorting groceries and showing what to eat first"></video>
+        <video src="/img/home/promo-glow.mp4" poster="/img/home/promo-glow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Tum Tum in 20 seconds: snap your groceries, see what to eat first, grow your garden"></video>
       </div></div>
     </div>
   </div>
 </div>
 
-<div class="wrap"><div class="promo">
-  <div class="small">See it in 20 seconds</div>
-  <h2 class="sec-h">One photo.<br><span>Whole kitchen.</span></h2>
-  <div class="promo-phone"><video src="/img/home/promo-glow.mp4" poster="/img/home/promo-glow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Tum Tum in 20 seconds: snap your groceries, see what to eat first, grow your garden"></video></div>
-</div></div>
 
 <main class="wrap">
   <section>
