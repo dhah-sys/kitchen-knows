@@ -10,7 +10,7 @@ Snap your groceries or your grocery receipt, and Tum Tum turns it into a kitchen
 
 ## Get help
 
-- In the app: **Settings > Help & privacy > Send feedback**
+- In the app: **Settings > Help & feedback > Send feedback**
 - Email: **support@tumtumapp.com**
 
 We usually reply within two working days.
@@ -18,7 +18,7 @@ We usually reply within two working days.
 ## Common questions
 
 **How do I delete my data?**
-In the app, open **Settings > Help & privacy > Delete all my data**. Everything on your iPhone is removed. Our server's records clear themselves: what was read from a photo and its fingerprint after 30 days, receipt and usage counts after 400 days, and a Plus record one year after it ends. To have them removed sooner, send us a message.
+In the app, open **Settings > Delete all my data**. Everything on your iPhone is removed. Our server's records clear themselves: what was read from a photo and its fingerprint after 30 days, receipt and usage counts after 400 days, and a Plus record one year after it ends. To have them removed sooner, send us a message.
 
 **How do I cancel Tum Tum Plus?**
 Open **iPhone Settings > your name > Subscriptions > Tum Tum**. Deleting the app or your data does not cancel a subscription.

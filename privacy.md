@@ -27,7 +27,7 @@ Tum Tum helps you keep track of the food you buy and eat it before it goes bad. 
 
 Your Kitchen, receipt history, shopping list, meals and recipes, cookbook (including any photos of meals you take), nutrition details, garden, cooking timers and settings are saved on your iPhone. We cannot see them. The one exception: what was read from a receipt or groceries photo (the store, items, prices and date) is also kept on our server for 30 days, so scanning the same photo again is free (see **Our server**). They are part of your iPhone's own backup if you use one. Food you log and your goals in My plate stay on this iPhone too; they are never sent to us or anyone, and Delete all my data removes them. If you say a meal out loud, your iPhone turns your voice into text itself when it can; when it can't, your voice goes to Apple to be turned into text.
 
-You can remove all of it at any time in **Settings > Help & privacy > Delete all my data**. Three things are kept: how many receipts were read in the last 30 days, so the Plus limits work (a count only, with no receipt content), whether you share usage counts, and the random code that signs your copy of the app in to our server.
+You can remove all of it at any time in **Settings > Delete all my data**. Three things are kept: how many receipts were read in the last 30 days, so the Plus limits work (a count only, with no receipt content), whether you share usage counts, and the random code that signs your copy of the app in to our server.
 
 ## Photos read by AI: receipts and groceries
 
@@ -51,7 +51,7 @@ Our server is hosted by **Supabase**. It passes your photos and your cooking que
 - what was read from each photo (the store, items, prices and date), for 30 days, so scanning the same photo again is free; then it is cleared;
 - a scrambled code (a hash) of the network address a request came from, for one hour, to slow down attacks. Never the address itself;
 - messages you send with **Send feedback**, and your answers to the app's occasional short questions, with the random code for your copy of the app, until we have dealt with them (at most a year);
-- a few usage counts, such as "the app was opened today", "Meals was opened today", "3 foods were checked yesterday" or "a receipt was confirmed (16 foods)", with the time and the random code for your copy of the app, for at most 400 days. They never include food names, prices, photos or anything you typed. Turn them off in **Settings > Help & privacy > Share usage counts**.
+- a few usage counts, such as "the app was opened today", "Meals was opened today", "3 foods were checked yesterday" or "a receipt was confirmed (16 foods)", with the time and the random code for your copy of the app, for at most 400 days. They never include food names, prices, photos or anything you typed. Turn them off in **Settings > Help & feedback > Share usage counts**.
 
 It does not keep your name, email, your iPhone's location, the receipt photo, your questions to Tum Tum or his answers, your Kitchen or My plate. Its logs record counts and errors, never receipt content or questions. These clean-ups run every day on their own.
 
@@ -104,7 +104,7 @@ Tum Tum is not meant for children under 13, and we do not knowingly collect info
 
 - Turn off usage counts, reminders or read-aloud in Settings at any time. Photos are read only when you scan one, and cooking questions go to Anthropic only when you ask one with Plus.
 - Delete everything on your iPhone with **Delete all my data**.
-- To ask for server records to be removed sooner, or for any privacy question, use **Settings > Help & privacy > Send feedback** or email **support@tumtumapp.com**.
+- To ask for server records to be removed sooner, or for any privacy question, use **Settings > Help & feedback > Send feedback** or email **support@tumtumapp.com**.
 - Depending on where you live (for example California or the EU), you may have rights to see, correct or delete your information. We will honor those requests.
 
 ## Changes
