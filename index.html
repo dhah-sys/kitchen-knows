@@ -30,16 +30,18 @@ body{margin:0;background:#fff;color:var(--ink);overflow-x:hidden;
   font:500 17px/1.4 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   -webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.hero :focus-visible,.social :focus-visible,.end :focus-visible,footer :focus-visible{outline-color:#fff}
 img,video{display:block;max-width:100%}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 h1,h2,h3{margin:0;letter-spacing:-.025em}
 
 /* store button */
 .store{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#000;border-radius:18px;
-  padding:13px 24px 13px 20px;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:transform .12s,box-shadow .12s}
-.store:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+  padding:13px 24px 13px 20px;white-space:nowrap;box-shadow:0 6px 0 rgba(4,34,20,.4);transition:transform .12s,box-shadow .12s}
+.store:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(4,34,20,.4)}
 .store svg{width:28px;height:28px;fill:#000}
-.store small{display:block;font-size:12px;line-height:1;opacity:.75;font-weight:600}
+.store small{display:block;font-size:13px;line-height:1;opacity:.8;font-weight:600}
 .store b{display:block;font-size:21px;line-height:1.1;font-weight:700}
 .store.dark{background:#000;color:#fff}.store.dark svg{fill:#fff}
 
@@ -50,11 +52,11 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px}
 .brand img{width:36px;height:36px;border-radius:10px;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
 header nav{display:flex;gap:16px;font-size:15px;font-weight:700;opacity:.92}
-.hero-in{padding:22px 0 0;text-align:center}
-.hero h1{font-size:clamp(46px,13vw,92px);line-height:.95;font-weight:900}
+.hero-in{padding:22px 20px 0;text-align:center}
+.hero h1{font-size:clamp(40px,13vw,92px);line-height:.95;font-weight:900}
 .hero h1 .stk{display:inline-block;background:var(--red);color:#fff;padding:0 .18em .06em;border-radius:.22em;
   transform:rotate(-3deg);margin-top:.08em;box-shadow:0 6px 0 var(--red-d)}
-.lead{font-size:clamp(18px,4.9vw,23px);margin:22px auto 22px;max-width:20em;color:rgba(255,255,255,.9);font-weight:500}
+.lead{font-size:clamp(18px,4.9vw,23px);margin:22px auto 22px;max-width:20em;color:rgba(255,255,255,.9);font-weight:500;text-wrap:balance}
 .lead b{color:var(--lime);font-weight:800}
 .chips{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
 .chip{font-size:14px;font-weight:800;padding:7px 13px;border-radius:99px;background:rgba(255,255,255,.14);color:#fff}
@@ -65,11 +67,11 @@ header nav{display:flex;gap:16px;font-size:15px;font-weight:700;opacity:.92}
   animation:bob 3.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
 .iphone{position:relative;z-index:2;border-radius:46px;padding:9px;background:#0b0c0d;
-  box-shadow:0 0 0 2px #2d2f32 inset,0 30px 70px -10px rgba(0,0,0,.45)}
+  box-shadow:0 0 0 2px #2d2f32 inset,0 30px 70px -10px rgba(3,28,16,.7)}
 .iphone .screen{border-radius:38px;overflow:hidden;background:#07130d;aspect-ratio:9/16}
 .iphone video{width:100%;height:100%;object-fit:cover}
 .sticker{position:absolute;z-index:4;font-family:inherit;background:#fff;color:var(--ink);font-weight:800;font-size:14px;
-  border-radius:14px;padding:8px 11px;box-shadow:0 10px 24px -8px rgba(0,0,0,.4);white-space:nowrap}
+  border-radius:14px;padding:8px 11px;box-shadow:0 10px 24px -8px rgba(3,28,16,.6);white-space:nowrap}
 .sticker i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .s1{left:-44px;top:-62px;transform:rotate(-6deg)} .s1 i{background:var(--red)}
 .s2{right:-44px;top:-54px;transform:rotate(5deg)} .s2 i{background:#2fb46b}
@@ -85,11 +87,11 @@ section{padding:52px 0 0}
 .card h3{font-size:21px;line-height:1.05;font-weight:900}
 .card p{margin:6px 0 0;font-size:14.5px;line-height:1.3;color:rgba(18,20,23,.72);font-weight:600}
 .card .shot{margin:14px auto 0;width:86%;flex:1;min-height:120px;max-height:150px;border-radius:20px 20px 0 0;overflow:hidden;background:#fff;
-  box-shadow:0 12px 30px -8px rgba(0,0,0,.25);transform:rotate(-2deg) translateY(6px)}
+  box-shadow:0 12px 30px -8px var(--sh,rgba(0,0,0,.25));transform:rotate(-2deg) translateY(6px)}
 .card:nth-child(odd) .shot{transform:rotate(2deg) translateY(6px)}
 .card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.c-red{background:var(--red);color:#fff}.c-red p{color:rgba(255,255,255,.88)}
-.c-mint{background:var(--mint)} .c-butter{background:var(--butter)} .c-lilac{background:var(--lilac)} .c-sky{background:var(--sky)}
+.c-red{background:var(--red);color:#fff;--sh:rgba(110,16,6,.55)}.c-red p{color:rgba(255,255,255,.88)}
+.c-mint{background:var(--mint);--sh:rgba(15,74,48,.3)} .c-butter{background:var(--butter);--sh:rgba(110,78,0,.3)} .c-lilac{background:var(--lilac);--sh:rgba(52,36,120,.28)} .c-sky{background:var(--sky);--sh:rgba(16,62,110,.28)}
 .card.big{grid-column:1/-1;min-height:300px}
 .card.big h3{font-size:30px}
 .card.big .row{display:flex;gap:12px;flex:1}
@@ -111,12 +113,12 @@ section{padding:52px 0 0}
 .social .sec-h{color:#fff}
 .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 a.poster{display:block}
-.poster{border-radius:18px;overflow:hidden;aspect-ratio:9/16;border:3px solid #fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);position:relative}
+.poster{border-radius:18px;overflow:hidden;aspect-ratio:9/16;border:3px solid #fff;box-shadow:0 14px 30px -10px rgba(110,16,6,.65);position:relative}
 .poster:nth-child(1){transform:rotate(-4deg)} .poster:nth-child(2){transform:translateY(-10px)} .poster:nth-child(3){transform:rotate(4deg)}
 .poster img{width:100%;height:100%;object-fit:cover}
 .poster::after{content:"";position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px;border-radius:50%;
   background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat}
-.poster .views{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px}
+.poster .views{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px;white-space:nowrap}
 /* glowing promo band */
 .social .small{font-weight:800;opacity:.9;font-size:15px;margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
 
@@ -139,9 +141,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
 footer a:hover{color:#fff}
 
 @media (max-width:420px){ header nav .hide-s{display:none} }
+@media (max-width:640px){ .poster .views{left:50%;transform:translateX(-50%);padding:4px 7px;font-size:12px;letter-spacing:-.01em} }
+@media (max-width:380px){ .social .wrap{padding:0 12px} .posters{gap:6px} .poster .views{padding:4px 5px} }
+@media (max-width:350px){ .social .wrap{padding:0 8px} .posters{gap:4px} .poster .views{padding:4px 3px} }
 @media (min-width:900px){
-  .hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;text-align:left;padding:40px 0 0}
+  .hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;text-align:left;padding:40px 20px 0}
   .hero-copy{padding-bottom:110px}
+  .hero h1{font-size:min(92px,8.6vw)}
   .lead{margin-left:0}
   .chips{justify-content:flex-start}
   .stage{width:300px;margin:140px auto -60px}
@@ -149,19 +155,21 @@ footer a:hover{color:#fff}
   .s1{left:-118px;top:23%} .s2{right:-118px;top:64%}
   .bento{grid-template-columns:repeat(3,1fr);gap:16px}
   .card{min-height:340px;padding:24px 22px 0}
-  .card .shot{max-height:none}
+  .card .shot{max-height:300px}
   .guide{min-height:96px} .guide small{display:block}
   .social{margin-top:120px;padding:44px 0}
   .social .wrap{padding:0 30px}
   .card.big{grid-column:span 2;grid-row:span 2}
   .card.big h3{font-size:44px}
-  .card.big .shot{height:540px;width:46%}
+  .card.big .shot{height:min(660px,100%);width:48%}
   .card h3{font-size:25px}.card p{font-size:16px}
   .posters{grid-template-columns:repeat(3,230px);gap:26px;justify-content:start}
   .social .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px}
   .guides{grid-template-columns:repeat(3,1fr);gap:14px}
   section{padding-top:120px}
 }
+@media (min-width:900px) and (max-width:1340px){ .s1{left:-64px} .s2{right:-56px} }
+@media (min-width:900px) and (max-width:1020px){ .s2{right:-24px} }
 </style>
 </head>
 <body>
