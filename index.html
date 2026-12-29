@@ -19,267 +19,190 @@
 <meta name="theme-color" content="#16603f">
 <link rel="icon" href="/img/home/favicon.png">
 <style>
-:root{
-  --green:#16603f; --green2:#0f4a30; --mint:#d9f5e3; --lime:#b8f07a;
-  --red:#ff4b36; --red-d:#d9341f; --butter:#fff0b8; --lilac:#ebe6ff; --sky:#dff0ff;
-  --ink:#121417; --soft:#575d64;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);overflow-x:hidden;
-  font:500 17px/1.4 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  -webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
+:root{--green:#16603f;--green2:#0b3b26;--mint:#c9f0d8;--lime:#b8f07a;--red:#ff4b36;--red-d:#d9341f;
+ --butter:#ffd95e;--lilac:#d9d0ff;--sky:#bfe0ff;--cream:#fff6e4;--ink:#121417}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--green2);color:var(--ink);overflow-x:hidden;font:500 17px/1.4 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.hero :focus-visible,.social :focus-visible,.end :focus-visible,footer :focus-visible{outline-color:#fff}
-img,video{display:block;max-width:100%}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-h1,h2,h3{margin:0;letter-spacing:-.025em}
-
-/* store button */
-.store{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#000;border-radius:18px;
-  padding:13px 24px 13px 20px;white-space:nowrap;box-shadow:0 6px 0 rgba(4,34,20,.4);transition:transform .12s,box-shadow .12s}
+.hero :focus-visible,.first:focus-visible,.end :focus-visible,footer :focus-visible{outline-color:#fff}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.86}
+.pad{padding-left:max(20px,4vw);padding-right:max(20px,4vw)}
+.store{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#000;border-radius:18px;padding:13px 24px 13px 20px;white-space:nowrap;box-shadow:0 6px 0 rgba(4,34,20,.4);transition:transform .12s,box-shadow .12s}
 .store:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(4,34,20,.4)}
-.store svg{width:28px;height:28px;fill:#000}
-.store small{display:block;font-size:13px;line-height:1;opacity:.8;font-weight:600}
-.store b{display:block;font-size:21px;line-height:1.1;font-weight:700}
-.store.dark{background:#000;color:#fff}.store.dark svg{fill:#fff}
+.store svg{width:28px;height:28px;fill:#000}.store small{display:block;font-size:13px;line-height:1;opacity:.8;font-weight:600}.store b{display:block;font-size:21px;line-height:1.1;font-weight:700}
+.chips{font-weight:700;font-size:15px;margin-top:18px;color:rgba(255,255,255,.85)}
 
-/* hero band */
-.hero{background:radial-gradient(120% 80% at 80% 0%,#1f7d52 0%,var(--green) 45%,var(--green2) 100%);color:#fff;
-  border-radius:0 0 40px 40px;overflow:hidden;position:relative}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px}
-.brand img{width:36px;height:36px;border-radius:10px;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
-header nav{display:flex;gap:16px;font-size:15px;font-weight:700;opacity:.92}
-.hero-in{padding:22px 20px 0;text-align:center}
-.hero h1{font-size:clamp(40px,13vw,92px);line-height:.95;font-weight:900}
-.hero h1 .stk{display:inline-block;background:var(--red);color:#fff;padding:0 .18em .06em;border-radius:.22em;
-  transform:rotate(-3deg);margin-top:.08em;box-shadow:0 6px 0 var(--red-d)}
-.lead{font-size:clamp(18px,4.9vw,23px);margin:22px auto 22px;max-width:20em;color:rgba(255,255,255,.9);font-weight:500;text-wrap:balance}
-.lead b{color:var(--lime);font-weight:800}
-.chips{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
-.chip{font-size:14px;font-weight:800;padding:7px 13px;border-radius:99px;background:rgba(255,255,255,.14);color:#fff}
-.chip::before{content:"\2713  ";color:var(--lime)}
+/* food that floats: real cut-outs, moved a little by the scroll */
+.f{position:absolute;z-index:5;pointer-events:none;will-change:transform;filter:drop-shadow(0 22px 20px rgba(3,24,14,.45))}
+.f img{width:100%;height:auto;transform:rotate(var(--r,0deg))}
+.f.near{filter:blur(3px) drop-shadow(0 26px 24px rgba(3,24,14,.45))}
 
-.stage{position:relative;width:min(258px,66vw);margin:130px auto -40px}
-.peek{position:absolute;left:50%;top:-127px;width:150px;transform:translateX(-50%);z-index:3;
-  animation:bob 3.4s ease-in-out infinite}
-@keyframes bob{50%{transform:translateX(-50%) translateY(-6px)}}
-.iphone{position:relative;z-index:2;border-radius:46px;padding:9px;background:#0b0c0d;
-  box-shadow:0 0 0 2px #2d2f32 inset,0 30px 70px -10px rgba(3,28,16,.7)}
-.iphone .screen{border-radius:38px;overflow:hidden;background:#07130d;aspect-ratio:9/16}
-.iphone video{width:100%;height:100%;object-fit:cover}
-.sticker{position:absolute;z-index:4;font-family:inherit;background:#fff;color:var(--ink);font-weight:800;font-size:14px;
-  border-radius:14px;padding:8px 11px;box-shadow:0 10px 24px -8px rgba(3,28,16,.6);white-space:nowrap}
-.sticker i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
-.s1{left:-44px;top:-62px;transform:rotate(-6deg)} .s1 i{background:var(--red)}
-.s2{right:-44px;top:-54px;transform:rotate(5deg)} .s2 i{background:#2fb46b}
+/* hero: one lamp above the phone, dark at the edges */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(60% 62% at 50% 46%,#2f9a68 0%,#1b7049 38%,#0f4a30 72%,#0a3521 100%)}
+header{position:relative;z-index:8}header .pad{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px}.brand img{width:36px;height:36px;border-radius:10px}
+header nav{display:flex;gap:22px;font-size:16px;font-weight:700}
+.hero h1{font-size:24.5vw;padding:10px 4vw 0;position:relative;z-index:1}
+.hero h1 span{display:block}
+.hero h1 .stk{display:inline-block;background:var(--red);padding:.02em .1em .11em;margin:.1em 0 0 -.04em;border-radius:.14em;transform:rotate(-2.5deg);font-size:.9em}
+.copy{position:relative;z-index:6;padding:22px 5vw 0}
+.lead{font-size:20px;line-height:1.3;margin:0 0 18px;max-width:20em;font-weight:600;text-wrap:balance}
+.stage{position:relative;z-index:4;width:min(264px,68vw);margin:150px auto -120px}
+.peek{position:absolute;left:50%;top:-137px;width:162px;transform:translateX(-50%);z-index:3;filter:drop-shadow(0 10px 14px rgba(3,24,14,.35))}
+.iphone{position:relative;z-index:2;border-radius:46px;padding:9px;background:#0b0c0d;box-shadow:0 0 0 2px #2d2f32 inset,0 50px 80px -10px rgba(2,18,10,.85)}
+.screen{border-radius:38px;overflow:hidden;background:#07130d;aspect-ratio:9/16}.screen video{width:100%;height:100%;object-fit:cover}
+.h1f{width:104px;right:-14px;top:58px;--r:14deg}.h2f{width:86px;left:-26px;top:655px;--r:-20deg}.h3f{width:92px;right:-8px;top:640px;--r:10deg}.h4f{width:96px;left:-16px;top:860px;--r:12deg}.h5f{width:130px;right:-54px;top:880px;--r:-14deg}
 
-/* sections */
-section{padding:52px 0 0}
-.sec-h{font-size:clamp(34px,9vw,58px);line-height:1;font-weight:900;margin-bottom:22px}
-.sec-h span{color:var(--red)}
+/* red block */
+.first{display:block;position:relative;overflow:hidden;background:var(--red);color:#fff;padding-top:64px}
+.first h2{font-size:24vw;position:relative;z-index:1}
+.first h2 em{font-style:normal;color:#8d1507}
+.first p{font-size:20px;font-weight:700;line-height:1.3;max-width:15em;margin:20px 0 0;position:relative;z-index:6}
+.phone{position:relative;border-radius:34px;padding:7px;background:#0b0c0d;overflow:hidden;box-shadow:0 40px 60px -14px var(--sh,rgba(90,10,2,.6))}
+.phone img{border-radius:27px;width:100%}
+.first .phone{width:min(260px,66vw);margin:40px auto 0;height:440px;margin-bottom:-14px;border-radius:34px 34px 0 0;z-index:3;transform:rotate(3deg)}
+.a1{width:140px;left:-78px;top:500px;--r:-10deg}.a2{width:120px;right:-22px;top:400px;--r:12deg}.a3{width:110px;right:-18px;top:690px;--r:-8deg}
 
-/* bento */
-.bento{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{border-radius:28px;padding:18px 16px 0;overflow:hidden;display:flex;flex-direction:column;min-height:228px;position:relative}
-.card h3{font-size:21px;line-height:1.05;font-weight:900}
-.card p{margin:6px 0 0;font-size:14.5px;line-height:1.3;color:rgba(18,20,23,.72);font-weight:600}
-.card .shot{margin:14px auto 0;width:86%;flex:1;min-height:120px;max-height:150px;border-radius:20px 20px 0 0;overflow:hidden;background:#fff;
-  box-shadow:0 12px 30px -8px var(--sh,rgba(0,0,0,.25));transform:rotate(-2deg) translateY(6px)}
-.card:nth-child(odd) .shot{transform:rotate(2deg) translateY(6px)}
-.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
-.c-red{background:var(--red);color:#fff;--sh:rgba(110,16,6,.55)}.c-red p{color:rgba(255,255,255,.88)}
-.c-mint{background:var(--mint);--sh:rgba(15,74,48,.3)} .c-butter{background:var(--butter);--sh:rgba(110,78,0,.3)} .c-lilac{background:var(--lilac);--sh:rgba(52,36,120,.28)} .c-sky{background:var(--sky);--sh:rgba(16,62,110,.28)}
-.card.big{grid-column:1/-1;min-height:300px}
-.card.big h3{font-size:30px}
-.card.big .row{display:flex;gap:12px;flex:1}
-.card.big .txt{flex:1;padding-bottom:18px}
-.card.big .shot{width:50%;flex:none;margin:0;align-self:flex-end;height:250px;max-height:none;transform:rotate(3deg) translateY(10px)}
-.card.big .shot img{object-position:0 46%}
-.badge{display:inline-block;margin-top:12px;background:#fff;color:var(--red-d);font-weight:900;font-size:13px;border-radius:99px;padding:5px 11px}
-.badge.g{color:#1d8a52}
-.shot.mid img{object-position:0 52%}
+/* four colour blocks, edge to edge */
+.blocks{display:grid;grid-template-columns:1fr}
+.b{position:relative;overflow:hidden;min-height:400px;padding-top:36px;display:block}
+.b h3{font-size:15vw;position:relative;z-index:1}.b p{margin:12px 0 0;font-size:19px;font-weight:700;line-height:1.25;max-width:13em;position:relative;z-index:6}
+.b .phone{position:absolute;width:230px;right:7vw;top:178px;z-index:3;transform:rotate(var(--t,-3deg));transition:transform .25s ease-out}
+.b:hover .phone{transform:rotate(var(--t,-3deg)) translateY(-8px)}
+.b .f{width:112px;left:5vw;top:236px}
+.mint{background:var(--mint);--sh:rgba(11,59,38,.45);color:#0b3b26}.butter{background:var(--butter);--sh:rgba(110,78,0,.45);color:#4a3200}
+.sky{background:var(--sky);--sh:rgba(16,62,110,.4);color:#0c3358}.lilac{background:var(--lilac);--sh:rgba(52,36,120,.4);color:#2c1d6b}
+.b .phone.crop{height:330px}
+.free{background:var(--ink);color:#fff;padding-top:26px;padding-bottom:26px;font-size:19px;line-height:1.35;font-weight:600}
+.free b{color:var(--lime)}
 
-.plus{margin-top:12px;border-radius:28px;background:var(--ink);color:#fff;padding:20px;display:flex;gap:14px;align-items:center}
-.plus .ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--red);display:grid;place-items:center;font-weight:900;font-size:26px}
-.plus p{margin:0;font-size:15px;color:rgba(255,255,255,.75);font-weight:600}
-.plus b{color:#fff}
-
-/* social band */
-.social{margin-top:52px;background:var(--red);color:#fff;border-radius:36px;padding:30px 0 34px;overflow:hidden}
-.social .wrap{padding:0 18px}
-.social .sec-h{color:#fff}
+/* videos */
+.social{background:var(--cream);padding-top:64px;padding-bottom:72px;overflow:hidden}
+.social h2,.end h2,.guides h2{line-height:.95}.social h2{font-size:17vw}.social p{font-size:19px;font-weight:700;margin:14px 0 34px}
 .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-a.poster{display:block}
-.poster{border-radius:18px;overflow:hidden;aspect-ratio:9/16;border:3px solid #fff;box-shadow:0 14px 30px -10px rgba(110,16,6,.65);position:relative}
-.poster:nth-child(1){transform:rotate(-4deg)} .poster:nth-child(2){transform:translateY(-10px)} .poster:nth-child(3){transform:rotate(4deg)}
+.poster{display:block;border-radius:18px;overflow:hidden;aspect-ratio:9/16;border:3px solid #fff;box-shadow:0 18px 30px -12px rgba(80,50,10,.5);position:relative}
+.poster:nth-child(1){transform:rotate(-4deg)}.poster:nth-child(2){transform:translateY(-10px)}.poster:nth-child(3){transform:rotate(4deg)}
 .poster img{width:100%;height:100%;object-fit:cover}
-.poster::after{content:"";position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px;border-radius:50%;
-  background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat}
-.poster .views{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font-weight:800;font-size:13px;padding:5px 9px;border-radius:999px;white-space:nowrap}
-/* glowing promo band */
-.social .small{font-weight:800;opacity:.9;font-size:15px;margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
+.poster .views{position:absolute;left:50%;transform:translateX(-50%);bottom:8px;background:#121417;color:#fff;font-weight:800;font-size:12px;padding:4px 8px;border-radius:99px;white-space:nowrap}
 
 /* guides */
-.guides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.guide{border-radius:20px;padding:14px;min-height:72px;display:flex;flex-direction:column;justify-content:space-between;font-weight:800;font-size:16px;line-height:1.2;transition:transform .15s}
-.guide:hover{transform:translateY(-3px) rotate(-1deg)}
-.guide small{display:none;font-size:13px;font-weight:700;color:rgba(18,20,23,.6)}
-.guide:nth-child(6n+1){background:var(--butter)} .guide:nth-child(6n+2){background:var(--sky)} .guide:nth-child(6n+3){background:var(--mint)}
-.guide:nth-child(6n+4){background:var(--lilac)} .guide:nth-child(6n+5){background:#ffe3dd} .guide:nth-child(6n+6){background:#eef0f2}
-.more{display:inline-block;margin-top:14px;font-weight:900;color:var(--green);border-bottom:3px solid var(--lime)}
+.guides{background:#fff;padding-top:64px;padding-bottom:60px}
+.guides h2{font-size:17vw;margin-bottom:34px}.guides h2 span{color:var(--red)}
+.gg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g{position:relative;border-radius:24px;padding:16px;min-height:168px;overflow:hidden;font-weight:900;font-size:19px;line-height:1.1;letter-spacing:-.02em}
+.g img{position:absolute;right:-8px;bottom:-10px;width:104px;height:104px;object-fit:contain;transition:transform .25s ease-out;filter:drop-shadow(0 10px 10px rgba(30,20,0,.22))}
+.g:hover img{transform:translateY(-6px) rotate(-4deg)}
+.g1{background:var(--butter)}.g2{background:var(--sky)}.g3{background:var(--mint)}.g4{background:var(--lilac)}.g5{background:#ffc9bf}.g6{background:#e8ecef}
+.more{display:inline-block;margin-top:24px;font-weight:900;font-size:19px;color:var(--green);border-bottom:3px solid var(--lime)}
 
-/* end */
-.end{margin-top:110px;background:var(--green);color:#fff;border-radius:40px 40px 0 0;text-align:center;padding:30px 20px 34px;position:relative}
-.end img{width:150px;margin:-96px auto 6px}
-.end h2{font-size:clamp(34px,9vw,58px);font-weight:900;line-height:1;margin-bottom:20px}
+.end{position:relative;overflow:hidden;color:#fff;text-align:center;padding-top:56px;padding-bottom:64px;background:radial-gradient(60% 80% at 50% 30%,#2f9a68 0%,#16603f 45%,#0b3b26 100%)}
+.end img.tt{width:190px;margin:0 auto -14px;position:relative;z-index:3;filter:drop-shadow(0 18px 18px rgba(3,24,14,.5))}
+.end h2{font-size:15vw;margin-bottom:28px;position:relative;z-index:1}
 footer{background:var(--green2);color:rgba(255,255,255,.75);font-size:14px;font-weight:600;padding:22px 0 34px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
-footer a:hover{color:#fff}
+footer .wrap{padding:0 max(20px,4vw);display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:space-between}footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}footer a:hover{color:#fff}
+@media (max-width:420px){header nav .hide-s{display:none}}
 
-@media (max-width:420px){ header nav .hide-s{display:none} }
-@media (max-width:640px){ .poster .views{left:50%;transform:translateX(-50%);padding:4px 7px;font-size:12px;letter-spacing:-.01em} }
-@media (max-width:380px){ .social .wrap{padding:0 12px} .posters{gap:6px} .poster .views{padding:4px 5px} }
-@media (max-width:350px){ .social .wrap{padding:0 8px} .posters{gap:4px} .poster .views{padding:4px 3px} }
+@media (min-width:560px) and (max-width:899px){.h2f{left:auto;right:3vw;top:44vw}.h4f{display:none}.h3f{top:78vw}.h5f{top:96vw}}
 @media (min-width:900px){
-  .hero-in{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;text-align:left;padding:40px 20px 0}
-  .hero-copy{padding-bottom:110px}
-  .hero h1{font-size:min(92px,8.6vw)}
-  .lead{margin-left:0}
-  .chips{justify-content:flex-start}
-  .stage{width:300px;margin:140px auto -60px}
-  .peek{width:170px;top:-144px}
-  .s1{left:-118px;top:23%} .s2{right:-118px;top:64%}
-  .bento{grid-template-columns:repeat(3,1fr);gap:16px}
-  .card{min-height:340px;padding:24px 22px 0}
-  .card .shot{max-height:300px}
-  .guide{min-height:96px} .guide small{display:block}
-  .social{margin-top:120px;padding:44px 0}
-  .social .wrap{padding:0 30px}
-  .card.big{grid-column:span 2;grid-row:span 2}
-  .card.big h3{font-size:44px}
-  .card.big .shot{height:min(660px,100%);width:48%}
-  .card h3{font-size:25px}.card p{font-size:16px}
-  .posters{grid-template-columns:repeat(3,230px);gap:26px;justify-content:start}
-  .social .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px}
-  .guides{grid-template-columns:repeat(3,1fr);gap:14px}
-  section{padding-top:120px}
+ .hero{height:max(720px,min(100vh,60vw))}
+ .hero h1{font-size:13.8vw;padding:0 4vw;letter-spacing:-.042em;line-height:.88;display:grid;grid-template-columns:auto auto;justify-content:space-between}
+ .hero h1 .l1{grid-column:1/-1;white-space:nowrap}
+ .hero h1 .l2{white-space:nowrap}
+ .hero h1 .stk{font-size:.93em;justify-self:end;margin:.02em 0 0}
+ .copy{position:absolute;left:4vw;bottom:44px;padding:0;width:min(27vw,400px)}
+ .lead{font-size:clamp(18px,1.6vw,24px)}
+ .stage{position:absolute;left:50%;top:calc(66px + 20vw);width:23vw;margin:0;transform:translateX(-28%)}
+ .peek{width:62%;top:-11.9vw}
+ .h1f{width:8.5vw;right:27vw;left:auto;top:calc(66px + 24vw);--r:14deg}
+ .h2f{width:13vw;left:auto;right:3vw;top:calc(66px + 30vw)}
+ .h3f{width:8vw;right:18vw;top:calc(66px + 35vw)}
+ .h4f{width:8vw;left:31vw;top:calc(66px + 29vw)}
+ .h5f{width:17vw;right:-6vw;top:calc(66px + 40vw)}
+ .first{min-height:0;height:47vw;padding-top:4.5vw}
+ .first h2{font-size:17vw}
+ .first p{font-size:24px;margin-top:2.4vw}
+ .first .phone{position:absolute;right:12vw;top:8vw;width:25vw;height:auto;margin:0;border-radius:34px}
+ .a1{width:15vw;left:46vw;top:29vw}.a2{width:12vw;right:3vw;top:5vw}.a3{width:12vw;right:4vw;top:27vw}
+ .blocks{grid-template-columns:1fr 1fr}
+ .b{height:38vw;max-height:600px;padding-top:3.4vw}
+ .b h3{font-size:7vw}.b p{font-size:21px}
+ .b .phone{width:min(17vw,280px);right:5vw;top:9vw}.b .phone.crop{height:auto}
+ .b .f{width:11vw;left:13vw;top:auto;bottom:2.4vw}.mint .f{width:8vw;bottom:-1.5vw}
+ .free{font-size:24px;text-align:center}
+ .social{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4vw;padding-top:90px;padding-bottom:90px}
+ .social h2{font-size:9vw}.social p{font-size:22px;margin:24px 0 0}
+ .posters{grid-template-columns:repeat(3,15vw);gap:22px}.poster .views{font-size:14px;padding:5px 11px}
+ .guides{padding-top:90px;padding-bottom:90px}.guides h2{font-size:9vw;margin-bottom:48px}
+ .gg{grid-template-columns:repeat(3,1fr);gap:18px}.g{min-height:240px;padding:26px;font-size:30px}.g img{width:190px;height:190px;right:-6px;bottom:-16px}
+ .end h2{font-size:11vw}.end img.tt{width:270px;margin-bottom:-26px}
 }
-@media (min-width:900px) and (max-width:1340px){ .s1{left:-64px} .s2{right:-56px} }
-@media (min-width:900px) and (max-width:1020px){ .s2{right:-24px} }
+@media (prefers-reduced-motion:reduce){.f{transform:none!important}*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="hero">
-  <header><div class="wrap">
-    <a class="brand" href="/"><img src="/img/home/app-icon.webp" alt="">Tum Tum</a>
-    <nav><a href="/features/" class="hide-s">Features</a><a href="/blog/">Food guides</a></nav>
-  </div></header>
-  <div class="wrap hero-in">
-    <div class="hero-copy">
-      <h1>Eat it before it<br><span class="stk">goes bad.</span></h1>
-      <p class="lead"><b>Snap your groceries or your grocery receipt.</b> Tum Tum shows what to eat first.</p>
-      <a class="store" href="https://apps.apple.com/us/app/tum-tum-pantry-fridge/id6831769008" aria-label="Download on the App Store">
+  <header><div class="pad"><a class="brand" href="/"><img src="/img/home/app-icon.webp" alt="">Tum Tum</a>
+    <nav><a href="/features/" class="hide-s">Features</a><a href="/recipes/" class="hide-s">Recipes</a><a href="/blog/">Food guides</a></nav></div></header>
+  <h1><span class="l1">Eat it before </span><span class="l2">it goes </span><span class="stk">bad.</span></h1>
+  <div class="copy"><p class="lead">Snap your groceries or your grocery receipt. Tum Tum shows what to eat first.</p>
+    <a class="store" href="https://apps.apple.com/us/app/tum-tum-pantry-fridge/id6831769008" aria-label="Download on the App Store">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
         <span><small>Download on the</small><b>App Store</b></span>
       </a>
-      <div class="chips"><span class="chip">No account</span><span class="chip">No ads</span></div>
-    </div>
-    <div class="stage">
-      <img class="peek" src="/img/home/tumtum-peek.webp" alt="Tum Tum peeking over the phone">
-      <div class="sticker s1"><i></i>Use soon</div>
-      <div class="sticker s2"><i></i>Still good</div>
-      <div class="iphone"><div class="screen">
-        <video src="/img/home/promo-glow.mp4" poster="/img/home/promo-glow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Tum Tum in 20 seconds: snap your groceries, see what to eat first, grow your garden"></video>
-      </div></div>
-    </div>
-  </div>
+    <div class="chips">No account. No ads.</div></div>
+  <div class="stage"><img class="peek" src="/img/home/tumtum-peek.webp" alt="Tum Tum peeking over the phone">
+    <div class="iphone"><div class="screen"><video src="/img/home/promo-glow.mp4" poster="/img/home/promo-glow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Tum Tum in 20 seconds: snap your groceries, see what to eat first, grow your garden"></video></div></div></div>
+  <div class="f h1f" data-p="-0.1" aria-hidden="true"><img src="/img/home/food-lemon.webp" alt=""></div><div class="f h2f" data-p="-0.22" aria-hidden="true"><img src="/img/home/food-avocado.webp" alt=""></div><div class="f h3f" data-p="-0.14" aria-hidden="true"><img src="/img/home/food-blueberries.webp" alt=""></div><div class="f h4f" data-p="-0.18" aria-hidden="true"><img src="/img/home/food-carrot.webp" alt=""></div><div class="f h5f near" data-p="-0.42" aria-hidden="true"><img src="/img/home/food-orange.webp" alt=""></div>
 </div>
-
-
-<main class="wrap">
-  <section>
-    <h2 class="sec-h">Your kitchen,<br><span>sorted.</span></h2>
-    <div class="bento">
-      <a class="card big c-red" href="/features/eat-first-food-expiration-tracker.html">
-        <div class="row">
-          <div class="txt">
-            <h3>Know what to eat first</h3>
-            <p>Tum Tum shows what to use first, every day.</p>
-            <span class="badge">Use soon</span><br><span class="badge g">Still good</span>
-          </div>
-          <div class="shot"><img src="/img/home/shot-use-soon-spinach.webp" alt="Use soon list in the app" loading="lazy"></div>
-        </div>
-      </a>
-      <a class="card c-mint" href="/features/fridge-and-pantry-tracker.html">
-        <h3>Kitchen list</h3><p>Fridge, freezer, pantry, counter.</p>
-        <div class="shot"><img src="/img/home/shot-kitchen-list.webp" alt="Your kitchen list in the app" loading="lazy"></div>
-      </a>
-      <a class="card c-butter" href="/features/smart-shopping-list.html">
-        <h3>Shopping list</h3><p>Knows what you already have.</p>
-        <div class="shot"><img src="/img/home/shot-shopping-you-have.webp" alt="Shopping list with You have notes" loading="lazy"></div>
-      </a>
-      <a class="card c-sky" href="/features/dinner-ideas-from-what-you-have.html">
-        <h3>Dinner ideas</h3><p>From what's already in your kitchen.</p>
-        <div class="shot mid"><img src="/img/home/shot-tonight-idea.webp" alt="For tonight dinner idea" loading="lazy"></div>
-      </a>
-      <a class="card c-lilac" href="/features/">
-        <h3>Grow a garden</h3><p>Every food you eat helps it grow.</p>
-        <div class="shot"><img src="/img/home/shot-garden-sprout.webp" alt="Tum Tum's window garden" loading="lazy"></div>
-      </a>
-    </div>
-    <div class="plus">
-      <div class="ic">+</div>
-      <p><b>Your kitchen list, shopping list and dinner ideas are free.</b> Scanning comes with Tum Tum Plus, with a free trial.</p>
-    </div>
-  </section>
-</main>
-
-<div class="wrap"><div class="social">
-  <div class="wrap">
-    <div>
-      <div class="small">Seen on Instagram · over 1 million views</div>
-      <h2 class="sec-h">Every family<br>has one.</h2>
-    </div>
-    <div class="posters">
+<main>
+<a class="first pad" href="/features/eat-first-food-expiration-tracker.html">
+  <h2>Eat <em>this</em><br>first.</h2><p>Tum Tum puts the food that goes bad soonest at the top.</p>
+  <div class="phone"><img src="/img/home/shot-week-soon.webp" alt="Use soon list in the app, soonest first" loading="lazy"></div>
+  <div class="f a1" data-p="-0.16" aria-hidden="true"><img src="/img/home/food-spinach.webp" alt=""></div><div class="f a2" data-p="-0.1" aria-hidden="true"><img src="/img/home/food-strawberries.webp" alt=""></div><div class="f a3" data-p="-0.22" aria-hidden="true"><img src="/img/home/food-broccoli.webp" alt=""></div>
+</a>
+<div class="blocks">
+  <a class="b mint pad" href="/features/fridge-and-pantry-tracker.html"><h3>Kitchen<br>list</h3><p>Fridge, freezer, pantry, counter.</p>
+    <div class="phone"><img src="/img/home/shot-week-kitchen.webp" alt="Your kitchen list in the app" loading="lazy"></div><div class="f " data-p="-0.08" aria-hidden="true"><img src="/img/home/food-milk.webp" alt=""></div></a>
+  <a class="b butter pad" href="/features/smart-shopping-list.html"><h3>Shopping<br>list</h3><p>Knows what you already have.</p>
+    <div class="phone" style="--t:3deg"><img src="/img/home/shot-shopping-you-have.webp" alt="Shopping list with You have notes" loading="lazy"></div><div class="f " data-p="-0.08" aria-hidden="true"><img src="/img/home/tumtum-market.webp" alt=""></div></a>
+  <a class="b sky pad" href="/features/dinner-ideas-from-what-you-have.html"><h3>Dinner<br>ideas</h3><p>From what's already in your kitchen.</p>
+    <div class="phone" style="--t:3deg"><img src="/img/home/shot-meals-ready.webp" alt="Tonight's dinner idea from food you have" loading="lazy"></div><div class="f " data-p="-0.08" aria-hidden="true"><img src="/img/home/food-salmon.webp" alt=""></div></a>
+  <a class="b lilac pad" href="/features/"><h3>Grow a<br>garden</h3><p>Every food you eat helps it grow.</p>
+    <div class="phone"><img src="/img/home/shot-garden-sprout.webp" alt="Tum Tum's window garden" loading="lazy"></div></a>
+</div>
+<div class="free pad"><b>Your kitchen list, shopping list and dinner ideas are free.</b> Scanning comes with Tum Tum Plus, with a free trial.</div>
+<div class="social pad"><div><h2>Every<br>family<br>has one.</h2><p>Over 1 million views on Instagram</p></div>
+<div class="posters">
       <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgMIdMos3um/" target="_blank" rel="noopener"><img src="/img/home/hit-last-piece.webp" alt="Video: who takes the last piece" loading="lazy"><span class="views">842K views</span></a>
       <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgIuDzHsNZa/" target="_blank" rel="noopener"><img src="/img/home/hit-one-more-poke.webp" alt="Video: just one more poke" loading="lazy"><span class="views">177K views</span></a>
       <a class="poster" href="https://www.instagram.com/tumtumpantry/reel/DgHAJsFsP8Z/" target="_blank" rel="noopener"><img src="/img/home/hit-one-more-check.webp" alt="Video: just one more check" loading="lazy"><span class="views">105K views</span></a>
     </div>
-  </div>
-</div></div>
-
-<main class="wrap">
-  <section>
-    <h2 class="sec-h">How long does<br>it <span>last?</span></h2>
-    <div class="guides">
-      <a class="guide" href="/blog/how-long-do-eggs-last.html">Eggs in the fridge<small>Free guide</small></a>
-      <a class="guide" href="/blog/how-long-does-milk-last.html">Milk after opening<small>Free guide</small></a>
-      <a class="guide" href="/blog/how-long-do-leftovers-last.html">Leftovers<small>Free guide</small></a>
-      <a class="guide" href="/blog/how-long-does-bread-last.html">Bread<small>Free guide</small></a>
-      <a class="guide" href="/blog/where-to-store-fruits-and-vegetables.html">Fruits and veg: where?<small>Free guide</small></a>
-      <a class="guide" href="/blog/best-by-vs-use-by-date-labels.html">Best by or use by?<small>Free guide</small></a>
-    </div>
-    <a class="more" href="/blog/">See all food guides &rarr;</a>
-  </section>
-</main>
-
-<div class="end">
-  <img src="/img/home/tumtum-wave.webp" alt="Tum Tum waving">
-  <h2>See you in<br>the kitchen.</h2>
-  <a class="store" href="https://apps.apple.com/us/app/tum-tum-pantry-fridge/id6831769008" aria-label="Download on the App Store">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
-    <span><small>Download on the</small><b>App Store</b></span>
-  </a>
-  <div class="chips"><span class="chip">No account</span><span class="chip">No ads</span></div>
 </div>
+<div class="guides pad"><h2>How long<br>does it <span>last?</span></h2><div class="gg">
+ <a class="g g1" href="/blog/how-long-do-eggs-last.html">Eggs in<br>the fridge<img src="/img/home/food-eggs.webp" alt="" loading="lazy"></a>
+ <a class="g g2" href="/blog/how-long-does-milk-last.html">Milk after<br>opening<img src="/img/home/food-milk.webp" alt="" loading="lazy"></a>
+ <a class="g g3" href="/blog/how-long-do-leftovers-last.html">Leftovers<img src="/img/home/food-leftovers.webp" alt="" loading="lazy"></a>
+ <a class="g g4" href="/blog/how-long-does-bread-last.html">Bread<img src="/img/home/food-bread.webp" alt="" loading="lazy"></a>
+ <a class="g g5" href="/blog/where-to-store-fruits-and-vegetables.html">Fruits and<br>veg: where?<img src="/img/home/food-banana.webp" alt="" loading="lazy"></a>
+ <a class="g g6" href="/blog/best-by-vs-use-by-date-labels.html">Best by<br>or use by?<img src="/img/home/food-yogurt.webp" alt="" loading="lazy"></a>
+</div><a class="more" href="/blog/">See all food guides &rarr;</a></div>
+</main>
+<div class="end pad"><img class="tt" src="/img/home/tumtum-wave.webp" alt="Tum Tum waving"><h2>See you in<br>the kitchen.</h2><a class="store" href="https://apps.apple.com/us/app/tum-tum-pantry-fridge/id6831769008" aria-label="Download on the App Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4.2zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
+        <span><small>Download on the</small><b>App Store</b></span>
+      </a><div class="chips">No account. No ads.</div></div>
 <footer><div class="wrap">
   <nav><a href="/features/">Features</a><a href="/blog/">Food guides</a><a href="/about.html">About</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
   <span>&copy; 2026 Dhiraj Pandey</span>
 </div></footer>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var fs=[].slice.call(document.querySelectorAll('.f')).map(function(e){return{e:e,p:+e.dataset.p,b:e.parentElement}}),t=0,k=innerWidth<900?.5:1;
+function d(){t=0;fs.forEach(function(x){var r=x.b.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;
+ var o=x.b.classList.contains('hero')?-r.top:(innerHeight-r.top-r.height*.8);x.e.style.transform='translate3d(0,'+(o*x.p*k).toFixed(1)+'px,0)'})}
+addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(d)},{passive:true});d()})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2bd9789b62d4530bb5f51beddd25d85"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
